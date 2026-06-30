@@ -1,0 +1,6 @@
+{
+  "name": "AstraPlan",
+  "description": "Stop Missing Deadlines. Start Winning Every Day. An AI productivity companion that plans, prioritizes, executes, and gamifies your daily workflow.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

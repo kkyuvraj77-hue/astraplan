@@ -1,0 +1,39 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "User account info and stats",
+      "type": "object",
+      "properties": {
+        "level": { "type": "integer" },
+        "xp": { "type": "integer" },
+        "astraCredits": { "type": "integer" },
+        "currentTheme": { "type": "string" },
+        "unlockedThemes": { "type": "array" },
+        "stats": { "type": "object" }
+      }
+    },
+    "CalendarEvent": {
+      "title": "Calendar Event",
+      "description": "Dynamic calendar agenda item added by user",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "time": { "type": "string" },
+        "location": { "type": "string" },
+        "createdAt": { "type": "object" }
+      },
+      "required": ["title", "time", "location"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profiles"
+    },
+    "/calendar_events/{eventId}": {
+      "schema": "CalendarEvent",
+      "description": "Collection of dynamic calendar events"
+    }
+  }
+}
